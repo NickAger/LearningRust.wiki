@@ -1,4 +1,5 @@
 * 2017 [Fearless concurrency in your microcontroller](http://blog.japaric.io/fearless-concurrency/)
+* [Rust Embedded](http://www.rust-embedded.org) - Rust Embedded aims to be a resource for Rust programmers writing software for embedded devices.
 * 2015 [Bare metal rust](http://www.randomhacks.net.s3-website-us-east-1.amazonaws.com/bare-metal-rust/)
 * 2015 [Pragmatic Bare Metal Rust](http://www.hashmismatch.net/pragmatic-bare-metal-rust/)
 * 2016 [FreeRTOS meets Rust](http://www.hashmismatch.net/index.html)
