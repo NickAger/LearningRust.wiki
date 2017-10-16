@@ -8,3 +8,4 @@
 * [intermezzOS](http://intermezzos.github.io/book/) - "intermezzOS is implemented in Rust ... a tutorial on writing an OS"
 * [Redox](https://www.redox-os.org) - is a Unix-like Operating System written in Rust, aiming to bring the innovations of Rust to a modern microkernel and full set of applications
 * [Corrode: Automatic semantics-preserving translation from C to Rust](https://github.com/jameysharp/corrode) - "This program reads a C source file and prints an equivalent module in Rust syntax. It's intended for partial automation of migrating legacy code that was implemented in C. This tool does not fully automate the job because its output is only as safe as the input was; you should clean up the output afterward to use Rust features and idioms where appropriate" - written in Haskell
+* Hacker news [discussion](https://news.ycombinator.com/item?id=15481673) on GitHub [Embedded Rust](https://github.com/rust-embedded/) respository
