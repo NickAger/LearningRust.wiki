@@ -1,4 +1,4 @@
-* 2018 [Programming an ARM microcontroller in Rust at four different levels of abstraction](http://pramode.in/2018/02/20/programming-a-microcontroller-in-rust-at-four-levels-of-abstraction/)
+* 2018 [Programming an ARM microcontroller in Rust at four different levels of abstraction](http://pramode.in/2018/02/20/programming-a-microcontroller-in-rust-at-four-levels-of-abstraction/), [hacker news discussion](https://news.ycombinator.com/item?id=16435332)
 * 2017 [Fearless concurrency in your microcontroller](http://blog.japaric.io/fearless-concurrency/)
 * [Rust Embedded](http://www.rust-embedded.org) - Rust Embedded aims to be a resource for Rust programmers writing software for embedded devices, associated [github repository](https://github.com/rust-embedded)
 * 2015 [Bare metal rust](http://www.randomhacks.net.s3-website-us-east-1.amazonaws.com/bare-metal-rust/)
