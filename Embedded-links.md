@@ -1,3 +1,4 @@
+* 02-2018 [Should you Rust in embedded yet?](https://kazlauskas.me/entries/rust-embedded-ready.html), [hacker news discussion](https://news.ycombinator.com/item?id=16488227)
 * 2018 [Programming an ARM microcontroller in Rust at four different levels of abstraction](http://pramode.in/2018/02/20/programming-a-microcontroller-in-rust-at-four-levels-of-abstraction/), [hacker news discussion](https://news.ycombinator.com/item?id=16435332)
 * 2017 [Fearless concurrency in your microcontroller](http://blog.japaric.io/fearless-concurrency/)
 * [Rust Embedded](http://www.rust-embedded.org) - Rust Embedded aims to be a resource for Rust programmers writing software for embedded devices, associated [github repository](https://github.com/rust-embedded)
