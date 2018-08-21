@@ -1,0 +1,1 @@
+* [smoltcp](https://github.com/m-labs/smoltcp) is a standalone, event-driven TCP/IP stack that is designed for bare-metal, real-time systems written in rust
