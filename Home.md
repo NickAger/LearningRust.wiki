@@ -2,4 +2,4 @@ Welcome to the LearningRust wiki!
 
 > Rust is a systems programming language that runs blazingly fast, prevents segfaults, and guarantees thread safety.
 
-* [Falling in love with Rust](http://dtrace.org/blogs/bmc/2018/09/18/falling-in-love-with-rust/)
+* [Falling in love with Rust](http://dtrace.org/blogs/bmc/2018/09/18/falling-in-love-with-rust/) - hacker news [discussion](https://news.ycombinator.com/item?id=18019926)
