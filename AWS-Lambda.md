@@ -1,0 +1,1 @@
+* https://github.com/srijs/rust-aws-lambda
