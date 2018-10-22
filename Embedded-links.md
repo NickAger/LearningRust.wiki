@@ -1,5 +1,7 @@
 * 02-2018 [Should you Rust in embedded yet?](https://kazlauskas.me/entries/rust-embedded-ready.html), [hacker news discussion](https://news.ycombinator.com/item?id=16488227)
+* [The embedded rust book](https://rust-embedded.github.io/book/)
 * 2018 [Programming an ARM microcontroller in Rust at four different levels of abstraction](http://pramode.in/2018/02/20/programming-a-microcontroller-in-rust-at-four-levels-of-abstraction/), [hacker news discussion](https://news.ycombinator.com/item?id=16435332)
+* [Writing an OS in Rust (Second Edition)](https://os.phil-opp.com), hacker news [discussion](https://news.ycombinator.com/item?id=18274235)
 * [Embedded Rust in 2018](https://blog.japaric.io/embedded-rust-in-2018/)
 * [Memory safe DMA transfers](https://blog.japaric.io/safe-dma/)
 * 2017 [Fearless concurrency in your microcontroller](http://blog.japaric.io/fearless-concurrency/)
