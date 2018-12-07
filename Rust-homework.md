@@ -7,6 +7,7 @@
 * [Memory-Mapped Registers in Tock](https://www.tockos.org/blog/2018/mmio-registers/) - comparison of svdregs vs svdrust
 * [Bit-level packing and unpacking](http://www.hashmismatch.net/libraries/packed-struct/)
 * [Bit flags crate](https://docs.rs/bitflags/1.0.4/bitflags/)
+* [Memory Mapped Registers](https://docs.rust-embedded.org/book/start/registers.html)
 
 ## Placement new
 * [How I Wrote a Modern C++ Library in Rust](https://hsivonen.fi/modern-cpp-in-rust/)
