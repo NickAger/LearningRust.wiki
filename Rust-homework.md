@@ -19,3 +19,6 @@ Homework from Kieran:
 * [Realtime for the masses](https://github.com/japaric/cortex-m-rtfm)
 * [Rust wrapper for FreeRTOS](https://github.com/hashmismatch/freertos.rs) and [Free Rtos meets rust](http://www.hashmismatch.net/freertos-meets-rust/)
 * [TockOS](https://www.tockos.org) - but more for running "mutually distrustful applications on low-memory and low-power microcontrollers"
+
+## Other
+* [Memory Safe DMA transfer](https://blog.japaric.io/safe-dma/)
