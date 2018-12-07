@@ -1,3 +1,5 @@
+Homework from Kieran.
+
 * How does Rust handle C++ placement new across a set of registers
 * How to bit twiddle with say a 32bit register
 * How does threading work for an embedded target.
