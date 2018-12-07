@@ -14,5 +14,6 @@
 * [Mapping rust to the vector table](https://rust-embedded.github.io/embedonomicon/exceptions.html)
 
 ## Embedded OS
+* [Realtime for the masses](https://github.com/japaric/cortex-m-rtfm)
 * [Rust wrapper for FreeRTOS](https://github.com/hashmismatch/freertos.rs) and [Free Rtos meets rust](http://www.hashmismatch.net/freertos-meets-rust/)
 * [TockOS](https://www.tockos.org) - but more for running "mutually distrustful applications on low-memory and low-power microcontrollers"
