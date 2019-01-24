@@ -1,0 +1,1 @@
+* http://lucteo.ro/2018/12/28/modern-dining-philosophers/ - [hack news discussion](https://news.ycombinator.com/item?id=18979836) - think the solution is cheating
